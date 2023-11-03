@@ -1,7 +1,6 @@
 # Welcome to the fictional-umbrella wiki!
 
 Here you will find a comprehensive list of publicly available datasets.   
-This is a work in progress, a good wiki looks something like [this](https://github.com/Netflix/Hystrix/wiki).
 
 ## List of datasets
 
