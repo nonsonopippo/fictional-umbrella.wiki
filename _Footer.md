@@ -1,1 +1,1 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lobortis velit eget arcu vestibulum vulputate. In bibendum commodo aliquam. Proin augue turpis, commodo at quam quis, ultricies laoreet purus. 
+This is a work in progress, a good wiki looks something like [this](https://github.com/Netflix/Hystrix/wiki).
