@@ -14,4 +14,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lobortis velit eg
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lobortis velit eget arcu vestibulum vulputate. In bibendum commodo aliquam. Proin augue turpis, commodo at quam quis, ultricies laoreet purus. 
 
 ## Additional files
-![Amalfi-colori-limoni](https://github.com/nonsonopippo/fictional-umbrella/assets/125072316/d3631b06-4841-4b61-88b3-8caa6b41ad7f)
+Please visit "Code"
