@@ -12,7 +12,7 @@ The dataset covers 17 million houses that were announced for sale, in Germany, f
 
 ### Variable descriptions
 * First and last day of the listing.
-* Price of the sale (btoh for the first and for the last day)
+* Price of the sale (both for the first and for the last day)
 * Characteristics of the house (floor space, rooms, year of construction, is there a balcony?, a garden?, etc.)
 * Type of house: apartment, single-family house, or apartment building.  
 
