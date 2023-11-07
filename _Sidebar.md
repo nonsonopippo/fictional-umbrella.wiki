@@ -1,3 +1,4 @@
 * [Home](https://github.com/nonsonopippo/fictional-umbrella/wiki)
-* [Statistisches Bundesamt](https://github.com/nonsonopippo/fictional-umbrella/wiki/Statistisches-Bundesamt)
-* [Dataset 2](https://github.com/nonsonopippo/fictional-umbrella/wiki/Dataset-2)
+* List of datasets:
+  - [F+B real estate](https://github.com/nonsonopippo/fictional-umbrella/wiki/F%EF%BC%8BB-real-estate)
+  - [immobilienscout24.de dataset](https://github.com/nonsonopippo/fictional-umbrella/wiki/immobilienscout24.de)
