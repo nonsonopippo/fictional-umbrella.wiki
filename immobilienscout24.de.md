@@ -32,3 +32,6 @@ There are several version of the dataset with different levels of security and a
 <img src="https://github.com/nonsonopippo/fictional-umbrella/assets/125072316/ce1fbc79-eac6-446e-b41b-a9f4fa44ba92" alt="Descriptive Statistics for F+B data" width="800" height="auto">.  
 Some application by Ahlfeldt et al. (2023).   
 Also, RWI offers some [descriptive statistics.](https://www.rwi-essen.de/fileadmin/user_upload/RWI/FDZ/summary_statistics_v9.pdf)
+
+[Fake Code](https://github.com/nonsonopippo/fictional-umbrella/files/13307084/yh.txt)
+
